@@ -33,6 +33,13 @@ const columns = [
     ],
   },
   {
+    header: "Legal",
+    links: [
+      { name: "Creator Terms", href: "/legal/creator-terms" },
+      { name: "Privacy Policy", href: "/legal/privacy-policy" },
+    ],
+  },
+  {
     header: "Contact",
     links: [
       { name: "WhatsApp", href: WHATSAPP_URL },
@@ -74,7 +81,7 @@ export default function SiteFooter() {
           </Button>
         </div>
 
-        <div className="grid grid-cols-2 gap-8 border-t border-line py-12 md:grid-cols-4">
+        <div className="grid grid-cols-2 gap-8 border-t border-line py-12 md:grid-cols-5">
           {columns.map((c) => (
             <div key={c.header} className="grid content-start gap-3">
               <h3 className="font-mono text-[11px] font-normal uppercase tracking-[0.16em] text-fg-3">
