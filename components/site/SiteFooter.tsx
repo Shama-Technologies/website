@@ -37,6 +37,7 @@ const columns = [
     links: [
       { name: "Creator Terms", href: "/legal/creator-terms" },
       { name: "Privacy Policy", href: "/legal/privacy-policy" },
+      { name: "Delete account", href: "/delete-account" },
     ],
   },
   {
