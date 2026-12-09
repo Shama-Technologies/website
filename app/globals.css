@@ -139,3 +139,131 @@ h3 {
     scroll-behavior: auto;
   }
 }
+
+/* Legal documents (rendered from content/legal markdown). */
+.legal-prose {
+  color: var(--color-fg-2);
+  line-height: 1.75;
+  font-size: 1rem;
+}
+.legal-prose h2 {
+  color: var(--color-fg);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 2.5rem 0 1rem;
+  padding-top: 0.5rem;
+  scroll-margin-top: 6rem;
+  border-top: 1px solid var(--color-line);
+}
+.legal-prose h2:first-child {
+  margin-top: 0;
+  border-top: 0;
+}
+.legal-prose p,
+.legal-prose ul,
+.legal-prose ol,
+.legal-prose blockquote,
+.legal-prose table {
+  margin: 0 0 1rem;
+}
+.legal-prose strong {
+  color: var(--color-fg);
+  font-weight: 600;
+}
+.legal-prose ul {
+  list-style: disc;
+  padding-left: 1.4rem;
+}
+.legal-prose ol {
+  list-style: decimal;
+  padding-left: 1.4rem;
+}
+.legal-prose li {
+  margin: 0.35rem 0;
+}
+.legal-prose a {
+  color: var(--color-glow);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.legal-prose blockquote {
+  border-left: 3px solid var(--color-brand-2);
+  background: rgb(108 99 255 / 0.08);
+  padding: 0.75rem 1rem;
+  border-radius: 0 0.75rem 0.75rem 0;
+}
+.legal-prose blockquote p {
+  margin: 0.4rem 0;
+}
+.legal-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  display: block;
+  overflow-x: auto;
+}
+.legal-prose th,
+.legal-prose td {
+  border: 1px solid var(--color-line-2);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+.legal-prose th {
+  color: var(--color-fg);
+  background: rgb(108 99 255 / 0.1);
+}
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  header,
+  footer,
+  .legal-chrome {
+    display: none !important;
+  }
+  .legal-page {
+    padding: 0 !important;
+  }
+  .legal-page h1 {
+    color: #000;
+    font-size: 24pt;
+  }
+  .legal-page .grid {
+    display: block !important;
+  }
+  .legal-prose,
+  .legal-prose h2,
+  .legal-prose strong,
+  .legal-prose th {
+    color: #000 !important;
+    background: none !important;
+  }
+  .legal-prose {
+    font-size: 11pt;
+    max-width: none;
+  }
+  .legal-prose h2 {
+    break-after: avoid;
+    border-top-color: #999;
+  }
+  .legal-prose p,
+  .legal-prose li,
+  .legal-prose tr {
+    break-inside: avoid;
+  }
+  .legal-prose a {
+    color: #000;
+  }
+  .legal-prose blockquote {
+    background: none;
+    border-left-color: #000;
+  }
+  .legal-prose th,
+  .legal-prose td {
+    border-color: #666;
+  }
+}
